@@ -1,0 +1,12 @@
+com/examly/springapp/exception/GlobalExceptionHandler.class
+com/examly/springapp/service/MedicalRecordServiceImpl.class
+com/examly/springapp/service/PatientServiceImpl.class
+com/examly/springapp/service/AppointmentServiceImpl.class
+com/examly/springapp/service/PatientService.class
+com/examly/springapp/service/MedicalRecordService.class
+com/examly/springapp/service/AdminServiceImpl.class
+com/examly/springapp/service/AppointmentService.class
+com/examly/springapp/service/DoctorService.class
+com/examly/springapp/service/DoctorServiceImpl.class
+com/examly/springapp/service/AdminService.class
+com/examly/springapp/aop/LoggingAspect.class
